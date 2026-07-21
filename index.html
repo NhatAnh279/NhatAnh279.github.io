@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhat Anh Nguyen</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <span class="nav-name">Nhat Anh Nguyen</span>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <h1>Nhat Anh Nguyen</h1>
+    <p class="title">Software Engineer Intern · Data Science & Economics</p>
+    <p class="location">Sydney, Australia</p>
+    <div class="hero-links">
+      <a href="mailto:anh.nguyennhat.work@gmail.com">Email</a>
+      <a href="https://github.com/NhatAnh279" target="_blank">GitHub</a>
+      <a <a href="https://www.linkedin.com/in/nhat-anh-nguyen-89a10236b" target="_blank">LinkedIn</a></a>
+      <a href="assets/resume.pdf" target="_blank">Resume</a>
+    </div>
+  </section>
+
+  <div class="content-wrap">
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About</h2>
+      <p>Penultimate-year Data Science and Economics student at Macquarie University with hands-on experience building backend systems in Java and Python, designing REST APIs, and integrating machine learning pipelines into production services. Eager to work with experienced engineering teams to gain real-world experience in software engineering and data analytics.</p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Macquarie University</span>
+          <span class="entry-date">Feb 2025 – Dec 2027</span>
+        </div>
+        <p class="entry-sub">Bachelor of Information Technology — Double Major in Data Science and Economics</p>
+        <ul>
+          <li>84.3 WAM (Distinction)</li>
+          <li>2026 Merit List recipient</li>
+          <li>Best Visualization — ASA DataFest 2026</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Banking Transaction Engine</span>
+          <a href="https://github.com/NhatAnh279/banking-engine" target="_blank" class="entry-link">GitHub →</a>
+        </div>
+        <p class="entry-sub">Java · Spring Boot · PostgreSQL · Docker · JUnit · GitHub Actions</p>
+        <ul>
+          <li>Engineered a transaction processing engine in Java Spring Boot with a 7-step Chain of Responsibility validation pipeline, handling fraud detection, AML structuring checks, and balance enforcement across every transaction.</li>
+          <li>Designed a layered REST API (Controller → Service → Repository) with full audit logging and an interest calculation service, reducing manual validation logic to zero through automated rule enforcement.</li>
+          <li>Containerised with Docker + PostgreSQL, achieving full test coverage via JUnit/Mockito unit tests and Testcontainers integration tests, with automated CI/CD via GitHub Actions.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Job Matcher — ML Web Application</span>
+          <a href="https://github.com/NhatAnh279/job-matcher" target="_blank" class="entry-link">GitHub →</a>
+        </div>
+        <p class="entry-sub">Python · FastAPI · PostgreSQL · SBERT · HuggingFace Spaces</p>
+        <ul>
+          <li>Built a dual-source web scraping pipeline (Jora + Seek) using Playwright and BeautifulSoup, extracting and validating job metadata across thousands of live listings automatically.</li>
+          <li>Designed and deployed a REST API with 9 FastAPI endpoints covering authentication, job search, match scoring, and market demand analysis, backed by PostgreSQL on Supabase.</li>
+          <li>Engineered a resume-to-job matching engine combining SBERT semantic similarity (60%) and keyword extraction (40%) across 16 industries, with KMeans clustering into 5 role profiles to surface best-fit career paths.</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Barista — Sunbrew Coffee</span>
+          <span class="entry-date">May 2025 – Present</span>
+        </div>
+        <ul>
+          <li>Prepared and served 100+ orders per shift in a high-volume café, maintaining consistent quality and composure during peak hours.</li>
+          <li>Worked closely with team members to keep operations running smoothly, stepping up independently when needed and communicating clearly under pressure.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div><span class="skill-label">Languages</span><p>Python, Java, SQL</p></div>
+        <div><span class="skill-label">Backend</span><p>Spring Boot, FastAPI, REST APIs, PostgreSQL</p></div>
+        <div><span class="skill-label">ML & Data</span><p>scikit-learn, SBERT, pandas, SHAP, KMeans</p></div>
+        <div><span class="skill-label">Tools</span><p>Docker, Git, GitHub Actions, HuggingFace</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Open to internship opportunities in software engineering and data analytics. Best reached via email.</p>
+      <a href="mailto:anh.nguyennhat.work@gmail.com" class="contact-link">anh.nguyennhat.work@gmail.com</a>
+      <a href="https://www.linkedin.com/in/nhat-anh-nguyen-89a10236b" target="_blank" class="contact-link" style="margin-left: 20px;">LinkedIn</a>
+    </section>
+
+    <footer>
+      <p>© 2026 Nhat Anh Nguyen</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
